@@ -19,15 +19,14 @@ the badge and the player's own observations remain part of the game.
 
 The Station 562 badge is connected to the DC562 DEF CON MMO: mmo.lockboxx.org.
 
-In the game, find the NPC named `n+1` at the house party in Act 3, if you can
-make it that far. His in-game digital badge grants access to the party and
-mirrors the real Station 562 badge.
+The NPC at the Act 3 house party carries a digital copy of the Station 562
+badge. The digital badge grants access to the party.
 
 To redeem a reward:
 
 1. Recover a codeword by solving one of the badge's CTF challenges.
-2. Find `n+1` at the house party in Act 3.
-3. Give the recovered codeword to `n+1`.
+2. Find the NPC with the Station 562 badge at the Act 3 house party.
+3. Give the recovered codeword to that NPC.
 4. Receive the associated loot.
 
 Rewards may include equipment, cards, and other items that make your character
